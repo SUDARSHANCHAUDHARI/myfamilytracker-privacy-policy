@@ -125,13 +125,16 @@ Every processor this app sends data to is named above: Google (Firebase Authenti
 
 ### Permissions added by Android libraries
 
-The app declares the nine above. The finished build carries six more, declared by the libraries it is built on rather than by the app's own code. They appear in the permission list you see on the Play Store, so they are listed here for completeness:
+The app declares the nine above. The finished build carries ten more, declared by the libraries it is built on rather than by the app's own code. Some of them appear in the permission list you see on the Play Store, so the whole set is listed here rather than a selection of it. The library named against each one is the library the manifest merger records as adding it:
 
-* **ACCESS_ADSERVICES_AD_ID**, **ACCESS_ADSERVICES_ATTRIBUTION**, **ACCESS_ADSERVICES_TOPICS** and **com.google.android.gms.permission.AD_ID**: Android's Privacy Sandbox advertising APIs, declared by the Google AdMob and Firebase Analytics libraries. Unlike most of our apps, these are genuinely advertising-related here: MyFamilyTracker shows rewarded ads, described under Third Parties above. They let AdMob read your advertising ID, measure which ads led to an install or an action, and use Android's Topics API. You can reset or delete your advertising ID in your device's Google settings.
-* **WAKE_LOCK**: Declared by Firebase Cloud Messaging. Lets a push notification wake the device enough to be delivered.
-* **com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE**: Declared by the Google Play libraries. Lets Google Play tell the app which link or campaign the install came from.
+* **ACCESS_ADSERVICES_AD_ID**, **ACCESS_ADSERVICES_ATTRIBUTION**, **ACCESS_ADSERVICES_TOPICS** and **com.google.android.gms.permission.AD_ID**: Android's Privacy Sandbox advertising APIs, declared by the Google Mobile Ads libraries. Unlike most of our apps, these are genuinely advertising-related here: MyFamilyTracker shows rewarded ads, described under Third Parties above. They let AdMob read your advertising ID, measure which ads led to an install or an action, and use Android's Topics API. You can reset or delete your advertising ID in your device's Google settings.
+* **WAKE_LOCK** and **com.google.android.c2dm.permission.RECEIVE**: Declared by Firebase Cloud Messaging. Together they are how Android wakes the device for a push notification and hands it to the app.
+* **com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE**: Declared by the Google Play measurement library. Lets Google Play tell the app which link or campaign the install came from.
+* **com.android.vending.BILLING**: Declared by the Google Play Billing library. It is what allows the subscription and in-app purchase flow described under Third Parties. Google Play handles the payment; the app never sees your payment details.
+* **com.google.android.providers.gsf.permission.READ_GSERVICES**: Declared by the reCAPTCHA library that Firebase Authentication depends on, for reading the device's Google services configuration during sign-in. It carries none of your personal data.
+* **com.sudarshantechlabs.myfamilytracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION**: Declared by AndroidX for this app alone, and only this app can hold it. It stops other apps on the device reaching receivers the app registers at runtime, so it restricts access rather than granting any.
 
-Verified against the merged manifest of the release build rather than the app's own manifest file.
+Taken from the merged manifest of the release build rather than the app's own manifest file: nineteen permissions in total, the nine above plus these ten.
 
 ### Optional Permissions
 
