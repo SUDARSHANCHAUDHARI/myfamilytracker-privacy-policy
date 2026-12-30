@@ -1,8 +1,8 @@
 # MyFamilyTracker Privacy Policy
 
 **Effective Date:** February 15, 2026
-_Last updated: November 9, 2026_
-**Version:** 2.3.0
+_Last updated: December 30, 2026_
+**Version:** 2.4.0
 
 MyFamilyTracker ("we," "our," or "us") is a family location tracking and sharing app for Android devices. This Privacy Policy explains what information the app collects, how it is used, and the choices you have. By installing or using MyFamilyTracker you agree to the practices described below.
 
@@ -94,8 +94,8 @@ MyFamilyTracker shows optional rewarded video ads from Google AdMob when you cho
 - See [Google's Privacy Policy](https://policies.google.com/privacy) for their data practices.
 - See [Firebase Privacy Policy](https://firebase.google.com/support/privacy) for Firebase data practices.
 - We use **Firebase Crashlytics** (Google) to collect crash reports. When the app crashes, Crashlytics may collect the crash details, your device model, Android OS version, app version, and a Crashlytics installation ID. We use this only to find and fix bugs.
-- We use **Sentry** for crash and performance monitoring. **Sentry is not a Google service**, and this app sends to a United States endpoint (`ingest.us.sentry.io`). Sentry receives crash details and stack traces, performance traces for roughly one in ten app sessions, and breadcrumbs recording which buttons and controls you tapped before an error — those breadcrumbs name the control, so they can include the label shown on it. **Screenshots are switched off.** The app sets no identity for you in Sentry and sends it no location data, no family group data and no profile fields. We use it only to find and fix bugs and slow screens. See [Sentry's Privacy Policy](https://sentry.io/privacy/).
-- Sentry can also be sent the layout of the screen an error happened on, which on this app's screens can include member names and place labels shown in the layout. **This is switched on in the current release (2.2.1) and earlier, so it applies to you today.** It is switched off in a future update.
+- We use **Sentry** for crash and performance monitoring. **Sentry is not a Google service**, and this app sends to a United States endpoint (`ingest.us.sentry.io`). Sentry receives crash details and stack traces, performance traces, and breadcrumbs recording which buttons and controls you tapped before an error — those breadcrumbs name the control, so they can include the label shown on it. The app sets no identity for you in Sentry and sends it no location data, no family group data and no profile fields. We use it only to find and fix bugs and slow screens. See [Sentry's Privacy Policy](https://sentry.io/privacy/).
+- **In the current release (2.1.0) and earlier, which is what you are running today, a crash also attaches a screenshot of the screen you were on, along with that screen's layout.** On this app's screens either can show member names and place labels. In this same release, performance traces are taken from **every** app session rather than a sample. All three are turned down in the next update: screenshots and screen layout off, and traces reduced to roughly one session in ten.
 - We use the **Google Maps Static API** to draw the small map image inside a location or emergency notification. To do that, the app sends the latitude and longitude being shown to `maps.googleapis.com`. This is a Google web service and is separate from the map you see inside the app, which is drawn on your device.
 - We use **Firebase Cloud Functions** (Google) to run server-side code that sends notifications to your family members and validates purchases. Those functions read the data needed for the notification, and their diagnostic logs record account identifiers.
 - We use **Google Play Billing** for subscriptions and in-app purchases, including validating them and restoring them, and for the rewards in the referral programme. Google Play processes purchase status; we never receive or store your payment details.
@@ -288,15 +288,23 @@ The app is designed with privacy in mind - you control who can see your location
 
 ---
 
-**Last Updated:** November 9, 2026
+**Last Updated:** December 30, 2026
+
+---
+
+## Recent Updates (Version 2.4.0 - December 30, 2026)
+
+- **Corrected what this policy said about Sentry, which described a version of the app that was never released.** The previous wording stated that screenshots were switched off and that performance traces were taken from about one session in ten, and it named 2.2.1 as the current release. The app actually published is **2.1.0**; versions 2.2.0 and 2.2.1 were built but never released, and the settings this policy described were changed only in that unreleased work.
+- In the release you are running, a crash **does** attach a screenshot of the screen you were on, as well as that screen's layout, and performance traces are taken from **every** session rather than a sample. The text above now says so.
+- Nothing about the app changed on this date. What changed is that this policy now describes the build you actually have. All three settings are already turned down in the next update.
 
 ---
 
 ## Recent Updates (Version 2.3.0 - November 9, 2026)
 
 - **Disclosed the family chat feature, which this policy had never mentioned at all.** The app stores the text of each message, your display name, your user ID and the group it went to in Firebase. Also stated the two things a reader most needs to know and were not written down anywhere: your messages are readable by the group, and **they are not deleted when you delete your account**, because the conversation belongs to the whole group. Email us to have yours removed. The data export does not include them either.
-- **Disclosed Sentry.** The app sends crash reports, performance traces for about one session in ten, and breadcrumbs naming the controls you tapped to Sentry, which is **not a Google service** and receives them at a United States endpoint. This had never been disclosed, and the previous wording of this section denied using "Analytics services (beyond Firebase Analytics)" and "Other third-party services" — both of which were untrue while Sentry was in the app. That denial is replaced with a list of every processor and the statement that there are no others.
-- **Said that the screen layout can go to Sentry too**, which on this app's screens can include member names and place labels, and that this is on in the current release (2.2.1) and earlier, and is switched off in a future update.
+- **Disclosed Sentry.** The app sends crash reports, performance traces and breadcrumbs naming the controls you tapped to Sentry, which is **not a Google service** and receives them at a United States endpoint. This had never been disclosed, and the previous wording of this section denied using "Analytics services (beyond Firebase Analytics)" and "Other third-party services" — both of which were untrue while Sentry was in the app. That denial is replaced with a list of every processor and the statement that there are no others.
+- **Said that the screen layout can go to Sentry too**, which on this app's screens can include member names and place labels. The version numbering in that statement, and the claim that screenshots were off, were both corrected on December 30, 2026 — see above.
 - **Disclosed the Google Maps Static API.** When a notification shows a small map image, the latitude and longitude being shown are sent to `maps.googleapis.com` to generate it. The policy previously said only that we "use Google Maps for map visualization", which reads as the on-device map.
 - **Disclosed Firebase Cloud Functions and Google Play Billing**, neither of which was named, and the referral programme's rewards.
 - **Listed the six permissions Android libraries merge in.** The app declares nine; the finished build carries fifteen. Unlike our other apps the advertising ones are genuinely advertising-related here, since MyFamilyTracker shows rewarded ads, so they are explained rather than waved away.
